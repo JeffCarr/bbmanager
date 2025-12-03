@@ -1,0 +1,19 @@
+# Godot specific
+.import/
+godot/.godot/
+godot/.mono/
+
+# Build artifacts
+*.log
+*.tmp
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# IDEs / editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
